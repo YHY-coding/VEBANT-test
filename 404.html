@@ -1,0 +1,7 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>VEBANT</title></head>
+<body style="background:#000;color:#ddd;font-family:sans-serif;padding:24px"><p id="m">読み込み中…</p>
+<script>
+var p=location.pathname,m=p.match(/^(.*?)\/(rooms|admin)\/([^/]+)\/?$/);
+if(m&&m[3]!=="_"){location.replace(m[1]+"/"+m[2]+"/_?r="+encodeURIComponent(decodeURIComponent(m[3]))+(location.search?"&"+location.search.slice(1):""));}
+else{var b=p.replace(/\/[^/]*$/,"/");document.getElementById("m").innerHTML='ページが見つかりません。<a style="color:#ddd" href="'+(m?m[1]:"")+'/">トップへ</a>';}
+</script></body></html>
